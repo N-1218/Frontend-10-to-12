@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .div{
+            background-color: palevioletred;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            animation-name: div;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            /* animation-iteration-count: infinite;
+            animation-direction:alternate-reverse; */
+            position: relative;
+        }
+        @keyframes div {
+            /* from{
+                top:200px;
+                background-color: pink;
+            }
+            to{
+                background-color: paleturquoise;
+                top: 0px;
+            } */
+
+            0%{
+                left: 0;
+                top: 0;
+            }
+           25%{
+            left: 200px;
+            top:0;
+           }
+           50%{
+            top: 200px;
+            left: 200px;
+           }
+           75%{
+            top: 200px;
+            left: 0px;
+           }
+           100%{
+             background-color:rgb(53, 60, 60);
+            top: 0px;
+            left: 0px;
+           
+           }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="div"></div>
+</body>
+</html>
