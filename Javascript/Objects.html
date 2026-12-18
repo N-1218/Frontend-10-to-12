@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    
+    <script>
+        //Objects----------------collection of properties/key and values.it used to store mutiples related pieces of information
+
+
+        // let student={
+        //     'name':"Kshitij",
+        //     'roll_no':101,
+        //     'course':"Java",
+        //     'Marks':80
+        // }
+        // console.log(student)
+        // console.log(student.roll_no)
+        // console.log(student.name)
+        // console.log(student.course)
+        // console.log(student.Marks)
+
+
+        //Bracket Notation-------we can access properties using []Brackets
+        // let employee={
+        //     'name':"sakshi",
+        //     'salary':50000,
+        //     'department':'Sales'
+        // }
+        // console.log(employee)
+        // console.log(employee["name"])
+        // console.log(employee["salary"])
+        // console.log(employee["department"])
+
+        //adding properties to an object
+    //     let student={
+    //         'name':"Kshitij",
+    //         'roll_no':101,
+    //         'course':"Java",
+    //         'Marks':80
+    //     }
+    //     //objectname.propertyname="Values"-----syntax
+    //    student.city="pune";
+    //    student.age=21
+    //     console.log(student["city"])
+    //     console.log(student["name"])
+    //     console.log(student["age"])
+       //console.log(student)
+
+     //updating object Properties
+    //    let employee={
+    //         'name':"sakshi",
+    //         'salary':50000,
+    //         'department':'Sales',
+    //         'age':40
+    //     }
+    //     employee.company_name="Cyber Tech"
+    //     console.log(employee)
+
+    //     employee.department="IT"
+    //     console.log(employee.department)
+    //     console.log(employee)
+
+    //    delete employee.age;
+    //    console.log(employee)
+
+//---object functions
+    // let patient={
+    //     'name':'ganesh',
+    //     'issue':"fever",
+    //     'bill_amount':300,
+    //     display:function(){
+    //         console.log("Patient Name",this.name)
+    //         console.log("problem",this.issue)
+
+    //     }
+    // }
+    // patient.display()
+
+
+
+    //nested object 
+    // let student={
+    //     'name':"sakshi",
+    //     'course':"Java Full Stack",
+    //     address:{
+    //         'city':"Pune",
+    //         'state':"Maharashtra",
+    //         pincode:{
+    //             'pin':411016,
+    //             'pin2':41101
+    //         }
+
+    //     }
+    // }
+    
+    // console.log(student.name)
+    // console.log(student.address.city)
+    // console.log(student.address.pincode)
+    // console.log(student.address.pincode.pin)
+
+
+//Array Objects
+// let student=[
+//     {
+//       'name':"janavi" , //-----0 Index
+//       'course':"Java Full Stack"
+//     },
+//     {
+//         'name':"Shreya",    //------1 index
+//         'course':"Python Full stack"
+//             }
+// ]
+// console.log(student[0].name)
+// console.log(student[0].course)
+// console.log(student[1].name)
+// console.log(student[1].course)
+
+
+//  let employee={
+//             'name':"sakshi",
+//             'salary':50000,
+//             'department':'Sales',
+//             'age':40
+//         }
+//         console.log(Object.keys(employee))
+//         console.log(Object.values(employee))
+//         console.log(Object.entries(employee))
+       
+
+        let student={
+            'name':"Skashi",
+            "age":22
+        }
+        let student1 ={
+            'course':"Java",
+            'city':"pune"
+        }
+        // Object.assign(student1,student)
+        // console.log(student1)
+
+        Object.freeze(student)
+        student.name="rahul"
+        console.log(student)
+
+
+
+        console.log(Object.hasOwn(student,"compny"))
+
+     
+
+
+
+    </script>
+</body>
+</html>
