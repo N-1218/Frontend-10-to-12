@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        //function --- block code that performs a specific task we can define
+        //a function once and call it multiple times 
+//syntax
+        // function functionname(){
+        //     //statement
+        // }
+
+
+//example
+
+    //     function greet(){
+    //         alert("Helloo Students....!")
+    //         console.log("Hello Students...!")
+    //     }
+    //    greet()
+
+
+    //Without Parameterize
+    // function Addition(){
+    //     let a=10
+    //     let b=39
+    //     let result=a+b
+    //     console.log("Addition is : ",result)
+    // }
+    // Addition()
+
+
+    //With Parameterized
+    // function Addition(a,b){
+    //     let result= a+b
+    //     console.log("Addition is ",result)
+    // }
+    // Addition(10,20)
+    // Addition(40,30)
+    // Addition(90,67)
+
+
+    // function Greet(name){
+    //     console.log("WELCOME",name)
+    // }
+    // Greet("Namrata")
+
+ // Function with return values---return statment sends a values back from the function to the calling statement
+
+ //return without Paramrter
+//  function Multiplication(a,b){
+//     return a*b
+//  }
+//  let result=Multiplication(20,30)
+//  console.log("Multiplication is ",result)
+
+//return statement with parameter
+// function Multiplication(a,b){
+//     let result=a*b
+//     return result
+// }
+// //   let ans=Multiplication(40,50)
+//   console.log(Multiplication(40,50))      
+
+
+
+//Arrow Functions 
+//an arrow function is shorter way to write a function in js
+
+//syntax
+// const functionname=(paramter)=>{
+//     //statement
+// }
+
+//example
+// const addition=(a,b)=>{
+//     let result=a+b
+//     return result
+
+// }
+// console.log(addition(40,50))
+
+
+// const square=a=>a*a;
+// console.log(square(5))
+
+// let greet=function(){
+//     console.log("welcome")
+// }
+// greet()
+
+
+//Defualt paramaters
+// function greet(name="student"){
+//     console.log("Welcome ",name)
+// }
+// greet()
+// greet("Namrata")
+
+//rest Paramter
+//syntax----- (...num)
+
+function Addition(...number){
+    let sum=0
+    for (let i =0;i<number.length;i++){
+        sum=sum+number[i]
+    }
+    return sum;
+}
+
+console.log(Addition(10,20,30))
+console.log(Addition(10,20,30,40,50,60))
+    </script>
+</body>
+</html>
