@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form </title>
+</head>
+<body>
+    <h2>Student Registration</h2>
+    <form onsubmit="return validation()">
+      Name:
+      <input type="text" id="name">
+      <br><br>
+      Email:
+      <input type="email" id="email">
+      <br><br>
+      Password:
+      <input type="password" id="password">
+      <br><br>
+      Mobile:
+      <input type="tel" id="mobile" maxlength="10">
+      <button type="submit">Register</button>
+    </form>
+    <script>
+        function validation(){
+            let name=document.getElementById("name").value;
+            let email=document.getElementById("email").value;
+            let passwod=document.getElementById("password").value;
+            let mobile=document.getElementById("mobile").values;
+            if(name==""){
+                alert("enter name")
+                return false;
+            }
+            if (email==""){
+                alert("enter valid email")
+                return false;
+
+            }
+            if(password.length<8){
+                alert("password must be 8 Character")
+                return false;
+
+            }
+            if (mobile.length!=10){
+                alert("Enter valid number")
+                return false;
+            }
+                alert("register succesfully")
+                return true;
+
+            
+        }
+    </script>
+</body>
+</html>

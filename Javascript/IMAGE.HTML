@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image</title>
+</head>
+<body>
+    <img src="../Image/flower.jpg" width="200px" height="150px" id="img" onmouseover="bigImg()" onmouseout="smallimg()">
+    <script>
+        function bigImg(){
+            let a=document.getElementById("img");
+            a.style.width="500px"
+            a.style.height="200px"
+        }
+        function smallimg(){
+            let a=document.getElementById("img");
+            a.style.width="200px"
+            a.style.height="150px"
+        }
+    </script>
+</body>
+</html>

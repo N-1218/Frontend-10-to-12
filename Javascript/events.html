@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body>
+    <button ondblclick="show()">Double click </button>
+    <button onmousemove="show()">Move mouse here</button> 
+    <input type="text" onkeydown="show()">
+    <select onchange="show()">
+        <option value="select">Select city</option>
+        <option value="Pune">Pune</option>
+        <option value="Mumbai">Mumbai</option>
+    </select>
+
+        <input type="text" oninput="show()">
+        <!-- <input type="text" onfocus="show()" placeholder="entervalue"> -->
+        <input type="text" onfocus="show1()" onblur="show()"placeholder="values">
+    <script> 
+    function show(){
+        console.log("Input unselected")
+    }
+    function show1(){
+    console.log("Input selected")
+    }    
+    // function show(){
+    //     console.log("you are typing......")
+    // }
+
+    // function show(){
+    //     alert("City Changed")
+    // }
+    // function show (){
+    //     console.log("Key pressed")
+    // }
+        // function show (){
+        //     alert("Mouse Over...!")
+        // }
+        // //double click
+        // function show(){
+        //     alert("Double clicked...!")
+        // }
+
+    </script>
+</body>
+</html>
